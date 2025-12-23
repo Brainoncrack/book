@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle2 } from 'lucide-react';
-import cover from '../public/cover.JPG';
+import cover from '../public/cover.jpg';
 const benefits = [{
   title: 'Understanding Emotional Needs',
   description: "Decode what she really means when she says she needs 'more connection' or 'support'."
