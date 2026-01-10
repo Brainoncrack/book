@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 export function AboutBook() {
   return <section className="py-24 px-4 bg-white">
